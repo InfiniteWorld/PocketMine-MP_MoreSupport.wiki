@@ -1,12 +1,9 @@
-Welcome to the PocketMine-MP_mcpe-1.2andPHP7.2plus32bit wiki!
+Welcome to the PocketMine-MP_MoreSupport wiki!
 # How to use this repository
 Currently we have following branches:
 * master: Default branch
 * master-32bit: master branch with 32 bit support
-* mcpe-1.2: mcpe-1.2 branch with PHP 7.2
-* mcpe-1.2: mcpe-1.2 with PHP 7.2 branch with 32 bit support
-* php/7.0: php/7.0 branch
-* php/7.0-32bit: php/7.0 branch with 32 bit support
+* mcpe-1.2-32bit: mcpe-1.2 branch with 32 bit support
 
 All of these branches are usually updated two times a week (Saturday and Sunday). If you want more update, you can fork this repository and update it yourself.
 
