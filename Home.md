@@ -13,4 +13,6 @@ Currently we have following branches:
 
 All of these branches are usually updated two times a week (Saturday and Sunday). If you want more update, you can fork this repository and update it yourself.
 
+PHP 7.0 branches are not really recommended to use as many stuffs use void return type, nullable types etc, which are incompatible with PHP 7.0.
+
 32-bit and PHP 7.0 are no longer supported by PocketMine-MP team, so **DO NOT** report issue that happens with these branches.
