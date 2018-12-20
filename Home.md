@@ -12,4 +12,10 @@ Currently we have following branches:
 
 All of these branches are usually updated two times a week (Saturday and Sunday). If you want more update, you can fork this repository and update it yourself.
 
+# Known issues with 32-bit branch
+* Gravity doesn't work properly, you'll probably want to use some hacks like minus amplifier levitation
+* There's a water breathing bar all the time even when you're not in water. This does not affect the gameplay, but it's still an annoying issue.
+* You might be not able to get 64-bit ints (like device id) properly
+In other words, this branch should only be used for testing purposes. NEVER use this in production.
+
 32-bit is no longer supported by PocketMine-MP team, so **DO NOT** report issue that happens with these branches.
