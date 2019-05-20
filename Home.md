@@ -1,19 +1,18 @@
 Welcome to the PocketMine-MP_MoreSupport wiki!
 
 # Introduction
-This repository was originally created only for myself to combine mcpe-1.2 branch with PHP 7.2 support, but later I decided to make this repository for some unsupported legacy platforms (32-bit, etc.). This will allow people who use fork/spoon because their machine isn’t supported by official PocketMine-MP to use it.
+This repository was originally created only for myself to combine mcpe-1.2 branch with PHP 7.2 support. Later, I decided to turn this into a project that aims to add support for legacy platforms (32-bit, etc.) back.
 
 # List of branches
 Currently we have the following branches:
 * master: Default branch
 * master_32-bit: master branch with 32-bit support
 
-Branches are updated when I'm willing to update them. If you need more updates, you can fork this repository and update these branches by yourself.
+Branches are updated when I'm willing to update them and may discontinue without any prior notice. People who need more updates will want to fork this repository and update by themselves.
 
-# Known issues with 32-bit branch
-* Gravity doesn't work properly, you'll probably want to use some hacks (like minus amplifier levitation)
-* There's a water breathing bar all the time even when you're not in the water. This doesn't directly affect the gameplay, but it's still an annoying issue.
-
-In other words, this branch should only be used for testing purposes. NEVER use this in production.
-
-32-bit is no longer supported by PocketMine-MP team, so do NOT report issues that happen with these branches.
+## 32-bit branch
+### FAQ
+* Q1. Where are 32-bit PHP binaries (or compile script)?
+* A1. The PHP binaries and compile script are not provided to prevent people who have no knowledge on this from using this. People with enough knowledge should be able to compile their own 32-bit PHP binaries.
+* Q2. Why does 32-bit branch use master branch?
+* A2. This fork is only maintained by myself, and it would be a pain for me to keep up with new changes when the major API bump occurs (for example, 3.0.0 to 4.0.0).
