@@ -1,7 +1,7 @@
 Welcome to the PocketMine-MP_MoreSupport wiki!
 
 # Introduction
-This repository was originally created only for myself to combine mcpe-1.2 branch with PHP 7.2 support. I later decided to turn this into a project that aims to add support for legacy platforms (such as 32-bit, etc.)that PocketMine-MP no longer supports.
+This repository was originally created only for myself to combine mcpe-1.2 branch with PHP 7.2 support. I later decided to turn this into a project that aims to add support for legacy platforms (such as 32-bit, etc.) that PocketMine-MP no longer supports.
 
 # List of branches
 Currently we have the following branches:
