@@ -13,6 +13,6 @@ Branches are updated when I'm willing to update them and may discontinue without
 ## 32-bit branch
 ### FAQ
 * Q1. Where are 32-bit PHP binaries (or compile script)?
-* A1. The PHP binaries and compile script are not provided to prevent people who have no knowledge on this from using this. People with enough knowledge should be able to compile their own 32-bit PHP binaries.
+* A1. The PHP binaries and compile script are not provided to prevent people who have no knowledge on this kind of stuff from using this. People with enough knowledge should be able to compile their own 32-bit PHP binaries.
 * Q2. Why does 32-bit branch use master branch?
 * A2. This fork is only maintained by myself, and it would be a pain for me to keep up with new changes when the major API bump occurs (for example, 3.0.0 to 4.0.0).
